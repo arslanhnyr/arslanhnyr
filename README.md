@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Arslan 👋
+# I'm Muhammad Arslan
 
 **IT Trainee | System & Network | Windows Server, Active Directory & Endpoint Central**
 
